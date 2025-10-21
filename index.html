@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+
+<script>
+    let obj = prompt("Площадь какой фигуры надо узнать ?")
+
+    if(obj == "квадрат" || obj == "Квадрат"){
+        let side1 = +prompt("1 сторона")
+        alert("Площадь квадрата: " + (side1 ** 2))
+    }else if(obj == "треугольник" || obj == "Треугольник"){
+        let side1 = +prompt("Основание треугольника")
+        let side2 = +prompt("Высота треугольника")
+        alert("Площадь треугольник: " + (0.5 * side1 * side2))
+    }else if(obj == "прямоугольник"|| obj == "Прямоугольник"){
+        let side1 = +prompt("1 сторона")
+        let side2 = +prompt("2 сторона")
+        alert("Площадь прямоугольник: " + (side1 * side2))
+    }else{
+       alert("Доступыне фигуры : квадрат, треугольник, прямоугольник")
+    }
+
+
+    let room = prompt("Укажите номер квартиры ")
+
+    if(room <= 4){
+
+        alert("Подъезд 1, Этаж 1 ")
+
+    }else if(room <= 8){
+
+        alert("Подъезд 1, Этаж 2 ")
+
+    }else if(room <=12){
+
+        alert("Подъезд 1, Этаж 3 ")
+
+    }else if(room <=16){
+
+        alert("Подъезд 1, Этаж 4 ")
+
+    }else if(room <= 20){
+
+        alert("Подъезд 1, Этаж 5 ")
+
+    }else if(room <= 24){
+
+        alert("Подъезд 2, Этаж 1 ")
+
+    }else if(room <=28){
+
+        alert("Подъезд 2, Этаж 2 ")
+
+    }else if(room <=32){
+
+        alert("Подъезд 2, Этаж 3 ")
+
+    }else if(room <= 36){
+
+        alert("Подъезд 2, Этаж 4 ")
+    }else if(room <= 40){
+
+        alert("Подъезд 2, Этаж 5 ")
+    }else if(room <= 44){
+
+        alert("Подъезд 3, Этаж 1 ")
+
+    }else if(room <=48){
+
+        alert("Подъезд 3, Этаж 2 ")
+
+    }else if(room <=52){
+
+        alert("Подъезд 3, Этаж 3 ")
+
+    }else if(room <= 56){
+
+        alert("Подъезд 3, Этаж 4 ")
+    }else if(room <= 60){
+
+        alert("Подъезд 3, Этаж 5 ")
+    }else{
+        alert("Всего квартир 60")
+    }
+
+
+
+</script>
+
+
+
+<body>   
+</body>
+</html>
